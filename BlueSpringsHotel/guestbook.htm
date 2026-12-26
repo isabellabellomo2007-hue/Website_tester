@@ -8,11 +8,13 @@
 
 </head>
 <body class="content-page">
-<header class="site-header"><a href="index.htm"><img class="logo" src="images/blue-springs-logo.png" alt="Blue Springs Hotel logo"></a><h1>Guest Book</h1></header>
-<nav class="site-nav" aria-label="Main navigation"><a href="index.htm">Home</a><a href="acknowledge.htm">Acknowledgement</a><a href="staff.htm">Staff</a><a href="cossack.htm">Cossack</a><a href="interest.htm">Interests</a><a href="activities.htm">Activities</a><a href="guestbook.htm" target=_blank rel=noopener>Guest Book</a></nav>
+<header class="site-header"><a href="index.html"><img class="logo" src="images/blue-springs-logo.png" alt="Blue Springs Hotel logo"></a><h1>Guest Book</h1></header>
+<nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="acknowledge.htm">Acknowledgement</a><a href="staff.htm">Staff</a><a href="cossack.htm">Cossack</a><a href="interest.htm">Interests</a><a href="activities.htm">Activities</a><a href="guestbook.htm" target=_blank rel=noopener>Guest Book</a></nav>
 <main id="main-content">
 <section class="prose"><h2>Share your experience</h2><p>We would love to hear about your stay. Please complete each field below. The ID is assigned by the hotel and cannot be changed.</p></section>
-<form id="guestbook-form" action="actionpage.php" method="post" novalidate>
+<form id="guestbook-form" name="guestbook" method="POST" action="/thank-you.html" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
+<input type="hidden" name="form-name" value="guestbook">
+<p class="visually-hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
 <div class="form-grid">
 <div class="form-field"><label for="guest-id">ID</label><input id="guest-id" name="id" value="3" disabled></div>
 <div class="form-field"><label for="first-name">First name</label><input id="first-name" name="fname" type="text" required autocomplete="given-name"></div>

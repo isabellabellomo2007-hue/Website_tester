@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
       message.textContent = "Please complete every field and do not enter the < character.";
       form.reportValidity();
     } else {
-      // The supplied actionpage.php receives the completed POST request when run through USBWebserver.
+      // Netlify Forms receives the completed POST request when the site is deployed.
       message.textContent = "Your review is being submitted.";
     }
   });
