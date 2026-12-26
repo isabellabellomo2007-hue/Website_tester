@@ -1,0 +1,64 @@
+/* Blue Springs Hotel stylesheet */
+:root{--navy:#173b56;--blue:#247b91;--aqua:#dff2f2;--sand:#f4ead8;--gold:#d9a441;--ink:#24323a;--white:#fff;--muted:#5d6b70}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:#f7f8f6}
+a{color:#075b78;text-underline-offset:3px}
+a:hover,a:focus{color:#9a5b00}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.staff-card:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+.home-header{min-height:300px;padding:30px max(5vw,24px);display:flex;gap:36px;align-items:center;background:linear-gradient(120deg,#153a54,#247b91);color:white}
+.logo{width:150px;height:150px;object-fit:contain;background:#1bb2d7;border-radius:12px}
+.home-header h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin:.2em 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;font-weight:bold;color:#f3d18b}
+.tagline{font-size:1.2rem}
+.home-nav,.site-nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px max(4vw,18px);background:var(--navy)}
+.home-nav a,.site-nav a{color:white;text-decoration:none;font-weight:bold;padding:10px 14px;border-radius:5px}
+.home-nav a:hover,.site-nav a:hover,.home-nav a:focus,.site-nav a:focus{background:var(--gold);color:#172d3a}
+.site-header{display:flex;align-items:center;gap:22px;padding:18px max(4vw,18px);background:linear-gradient(120deg,#153a54,#247b91);color:white}
+.site-header .logo{width:88px;height:88px}
+.site-header h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:0}
+main{max-width:1160px;margin:0 auto;padding:34px 24px 50px;min-height:55vh}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center;background:white;border-radius:14px;overflow:hidden;box-shadow:0 5px 20px #102d3b18}
+.hero-copy{padding:30px}
+.hero-copy h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;color:var(--navy)}
+.hero-image{width:100%;height:100%;min-height:340px;max-height:500px;object-fit:cover}
+.primary-link,.submit-button{display:inline-block;background:var(--navy);color:white;padding:12px 20px;border:0;border-radius:6px;font-weight:bold;text-decoration:none;cursor:pointer}
+.primary-link:hover,.submit-button:hover{background:#9a5b00;color:white}
+.intro-grid,.activity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.intro-grid article,.activity-grid section,.prose,.staff-card{background:white;padding:24px;border-radius:12px;box-shadow:0 4px 15px #102d3b10}
+h2,h3{color:var(--navy);line-height:1.25}
+.prose{margin-bottom:22px}
+.feature-image{display:block;width:min(100%,640px);max-height:360px;object-fit:cover;border-radius:12px;margin:20px auto}
+.staff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.staff-card{position:relative;text-align:center;min-height:240px}
+.staff-avatar{width:100px;height:100px;border-radius:50%;margin:0 auto 14px;object-fit:cover;display:block}
+.staff-card h2{font-size:1.2rem;margin:8px 0}
+.role{font-weight:bold;color:#247b91;margin:0}
+.popup{display:none;text-align:left;background:#173b56;color:white;padding:14px;border-radius:8px;margin-top:14px}
+.staff-card:hover .popup,.staff-card:focus .popup,.staff-card:focus-within .popup{display:block}
+.hint{font-size:.78rem;color:var(--muted);margin-top:16px}
+.place-list li{padding:7px 0}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:white}
+th,td{border:1px solid #c7d4d8;padding:12px;text-align:left}
+thead th{background:var(--navy);color:white}
+tbody tr:nth-child(even){background:#eaf3f4}
+tbody tr:hover{background:#f6dfad}
+tbody tr:focus{outline:3px solid var(--gold);outline-offset:-3px}
+.local-video{display:block;width:min(100%,640px);border-radius:14px;margin:12px auto}
+.video-frame{width:min(100%,450px);aspect-ratio:16/9;margin:12px auto}
+.video-frame iframe{width:100%;height:100%;border:0;border-radius:14px}
+#guestbook-form{background:#e5f2f3;padding:24px;border-radius:12px;margin:20px 0 30px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field.full{grid-column:1/-1}
+label{font-weight:bold;color:var(--navy)}
+input,textarea{width:100%;font:inherit;padding:12px;border:2px solid #78949c;border-radius:6px;background:white;color:var(--ink)}
+input:disabled{background:#d7e0e2;color:#4e5c61}
+textarea{resize:vertical}
+.form-message{font-weight:bold;color:#9a2c20;min-height:1.5em}
+footer{background:var(--navy);color:white;text-align:center;padding:20px}
+footer a{color:#ffe2a4}
+.small-note{font-size:.9rem;color:var(--muted)}
+@media(max-width:760px){.home-header{flex-direction:column;align-items:flex-start;min-height:auto}.hero{grid-template-columns:1fr}.hero-image{min-height:220px}.intro-grid,.activity-grid,.form-grid{grid-template-columns:1fr}.form-field.full{grid-column:auto}.site-header{align-items:flex-start}.site-header .logo{width:72px;height:72px}}
+@media print{.home-nav,.site-nav,footer{display:none!important}body{background:white;color:black}.home-header,.site-header{background:white;color:black;border-bottom:1px solid #777}main{max-width:none;padding:12px}.popup{display:block;background:white;color:black;border:1px solid #777}.staff-card{break-inside:avoid}}
